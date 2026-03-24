@@ -5,48 +5,99 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yuvaraj M | Portfolio</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
 <style>
-body {
+* {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #0f172a;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
     color: white;
 }
 
-header {
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
     text-align: center;
-    padding: 60px 20px;
+    padding: 80px 20px;
 }
 
-header h1 {
-    font-size: 40px;
+.hero h1 {
+    font-size: 50px;
 }
 
-header p {
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    margin-top: 10px;
     color: #94a3b8;
 }
 
+.btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* SECTION */
 section {
-    padding: 40px;
-    max-width: 900px;
+    padding: 50px;
+    max-width: 1100px;
     margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
 }
 
 .card {
     background: #1e293b;
     padding: 20px;
     border-radius: 12px;
-    margin-bottom: 20px;
+    transition: 0.3s;
 }
 
-h2 {
-    color: #38bdf8;
+.card:hover {
+    transform: translateY(-10px);
 }
 
-ul {
-    padding-left: 20px;
+/* PROJECT IMAGE */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
 }
 
+/* FOOTER */
 footer {
     text-align: center;
     padding: 20px;
@@ -57,80 +108,55 @@ footer {
 
 <body>
 
-<header>
-    <h1>Yuvaraj M</h1>
+<nav>
+    <h2>Yuvaraj</h2>
+</nav>
+
+<div class="hero">
+    <h1>Hi, I'm <span>Yuvaraj M</span></h1>
     <p>Python Developer | MCA Student | Full Stack Learner</p>
-    <p>Email: yuvarajeshevy@gmail.com | Phone: +91 9047753331</p>
-</header>
+    <a href="#" class="btn">Download Resume</a>
+</div>
 
 <section>
-    <h2>Profile</h2>
-    <div class="card">
-        Enthusiastic Computer Application graduate with strong knowledge in Python, SQL, and backend development. Passionate about building scalable applications and learning new technologies.
+    <h2>Skills</h2>
+    <div class="grid">
+        <div class="card">Python, Django, Flask</div>
+        <div class="card">SQL, RDBMS</div>
+        <div class="card">REST API Development</div>
+        <div class="card">Git, DevOps Basics</div>
     </div>
 </section>
 
 <section>
-    <h2>Skills</h2>
-    <div class="card">
-        <ul>
-            <li>Python, Django/Flask</li>
-            <li>SQL, RDBMS</li>
-            <li>REST API Development</li>
-            <li>Git, DevOps Basics</li>
-            <li>Cloud Basics (AWS/GCP)</li>
-        </ul>
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c" />
+            <h3>Data Security System</h3>
+            <p>Encryption, authentication and secure access system.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" />
+            <h3>Library Management</h3>
+            <p>Python-based system to manage books and users.</p>
+        </div>
     </div>
 </section>
 
 <section>
     <h2>Internship</h2>
     <div class="card">
-        <b>Python Developer Intern</b><br>
-        Shiash Info Solutions, Chennai (Jan 2024 – Apr 2024)
-        <ul>
-            <li>Worked on Python-based projects</li>
-            <li>Debugged and improved code</li>
-            <li>Gained real-world development experience</li>
-        </ul>
-    </div>
-</section>
-
-<section>
-    <h2>Projects</h2>
-    <div class="card">
-        <b>Data Security Framework</b>
-        <ul>
-            <li>Encryption & Decryption System</li>
-            <li>User Authentication & Access Control</li>
-            <li>Admin & Client Modules</li>
-        </ul>
-    </div>
-
-    <div class="card">
-        <b>Library Management System</b>
-        <ul>
-            <li>Book borrowing system</li>
-            <li>User tracking</li>
-            <li>Inventory management</li>
-        </ul>
+        Python Developer Intern – Shiash Info Solutions (2024)
     </div>
 </section>
 
 <section>
     <h2>Education</h2>
     <div class="card">
-        <ul>
-            <li>MCA – SRM University (2025–2027)</li>
-            <li>BCA – Vels University (CGPA: 8.07)</li>
-        </ul>
-    </div>
-</section>
-
-<section>
-    <h2>Certification</h2>
-    <div class="card">
-        Python Full Stack Development – QSpiders, Chennai
+        MCA – SRM University<br>
+        BCA – Vels University
     </div>
 </section>
 
